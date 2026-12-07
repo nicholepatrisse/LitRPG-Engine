@@ -7,7 +7,7 @@ from zipfile import ZipFile
 
 from pypdf import PdfReader
 
-from build import ART_PACK, ART_REFERENCES, HANDBOOK, ITEMS, KIT, ROOT, VERSION
+from build import ART_PACK, ART_REFERENCES, FEEDBACK_FORM, HANDBOOK, ITEMS, KIT, ROOT, VERSION
 from starter_content import read_starters
 
 class Document(HTMLParser):
@@ -49,7 +49,8 @@ def verify(output, repo):
     downloads = output / "downloads"
     local_assets = {KIT, HANDBOOK, ART_PACK, *(name for name, _ in ITEMS.values())}
     base = f"https://github.com/{repo}/releases/download/v{VERSION}/" if repo else ""
-    docs = {name: Document(output / name) for name in ("index.html", "feedback.html")}
+    docs = {name: Document(output / name) for name in ("index.html",)}
+    assert FEEDBACK_FORM in docs["index.html"].links
     for name, doc in docs.items():
         for url in doc.links:
             ref = urlsplit(url)
@@ -92,7 +93,7 @@ def verify(output, repo):
                 assert 0 <= pdf.get_page_number(link["/Dest"][0].get_object()) < len(pdf.pages)
             elif "/A" in link:
                 url = str(link["/A"]["/URI"])
-                if url in {"https://chatgpt.com/", "https://learn.chatgpt.com/docs/projects", "https://creativecommons.org/licenses/by/4.0/"}:
+                if url in {"https://chatgpt.com/", "https://learn.chatgpt.com/docs/projects", "https://creativecommons.org/licenses/by/4.0/", FEEDBACK_FORM}:
                     continue
                 assert not base or url.startswith(base), url
                 assert unquote(url.removeprefix(base)) in local_assets, url

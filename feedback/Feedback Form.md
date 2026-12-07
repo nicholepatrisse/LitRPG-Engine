@@ -1,6 +1,6 @@
 # Community playtest feedback
 
-Download or copy this template. Return your filled copy by private message to the person who gave you the kit. All questions are optional. Use a 1–5 rating, a short note or “N/A.” Leave out personal information and private campaign details.
+Submit feedback using the [Google Form](https://docs.google.com/forms/d/e/1FAIpQLScQs4_-D1DwfjkZtDplVGZe3J9X1VKen0DaV0rRtA1DUUQgfQ/viewform). The questions below are available as an offline reference.
 
 - Engine version: v0.1.0
 - Campaign name or premise:

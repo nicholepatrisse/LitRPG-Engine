@@ -27,7 +27,7 @@ Open http://127.0.0.1:8765. The generated portal and player downloads are in `di
 - `campaigns/` contains the authored campaign collection, custom template, and adjustments in one canonical source.
 - `art/` contains the approved style master and selected release illustrations.
 - `handbook/` contains the PDF source. It reads the canonical campaign collection, instructions, and artwork.
-- `website/` contains the static portal and local-download feedback form source.
+- `website/` contains the static portal and feedback link.
 - `tools/` builds and verifies both outputs. Only the build uses Python.
 - `feedback/` contains downloadable feedback and technical issue templates.
 
@@ -40,4 +40,4 @@ Open http://127.0.0.1:8765. The generated portal and player downloads are in `di
 
 The preparation workflow refuses a tag with an existing release and does not overwrite uploaded assets. For an update, bump `VERSION`, update the changelog, and use a fresh tag. Keep earlier GitHub Releases and their artifacts available. A later release leaves existing campaign state in the player's ChatGPT checkpoint. [GitHub Pages workflow guide](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) · [GitHub Releases guide](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
 
-Use GitHub Issues for reproducible technical problems with excerpts stripped of personal details. The website feedback form creates a text file locally for private sharing with a playtest contact.
+Use GitHub Issues for reproducible technical problems with excerpts stripped of personal details. The website links to a Google Form for playtest feedback.

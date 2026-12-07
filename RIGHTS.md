@@ -9,4 +9,4 @@ The original LitRPG Engine release material is licensed under [Creative Commons 
 | Website and handbook illustrations | Original generated artwork created for the LitRPG Engine release |
 | Pillow, ReportLab, and pypdf | External build dependencies under their own licenses |
 
-The technical issue form uses GitHub Issues, which can be public. Player feedback is downloaded locally for private sharing.
+The technical issue form uses GitHub Issues, which can be public. The Google Form accepts playtest feedback without collecting email addresses.

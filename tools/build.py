@@ -15,6 +15,7 @@ from starter_content import read_starters
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = (ROOT / "VERSION").read_text().strip()
+FEEDBACK_FORM = (ROOT / "feedback/form-url.txt").read_text().strip()
 SITE = ROOT / "website"
 ART = ROOT / "art"
 ITEMS = {
@@ -82,10 +83,11 @@ def build(output, repo):
     assets.mkdir(exist_ok=True)
     for filename, source in ITEMS.values():
         copyfile(ROOT / source, downloads / filename)
-    for name in ("style.css", "portal.js", "feedback.js", "assets/mark.svg"):
+    for name in ("style.css", "portal.js", "assets/mark.svg"):
         copyfile(SITE / name, output / name)
-    for key in ("start", "install", "player", "customize"):
+    for key in ("start", "install", "customize"):
         render_image(ART / f"{key}.png", assets / f"{key}.webp", max_width=1600 if key == "start" else 960)
+    render_image(ART / "handbook" / "player.png", assets / "player.webp")
     for key in CAMPAIGN_ART:
         render_image(ART / "handbook" / f"{key}.png", assets / f"{key}.webp")
     render_image(ART / "start.png", assets / "start-small.webp", size=(640,780))
@@ -96,7 +98,7 @@ def build(output, repo):
     starters, adjustments = section_copy()
     values = {key: f"downloads/{filename}" for key, (filename, _) in ITEMS.items()}
     values.update(
-        version=VERSION, starters=starters, adjustments=adjustments,
+        version=VERSION, starters=starters, adjustments=adjustments, feedback_form=escape(FEEDBACK_FORM, quote=True),
         project_text=escape((ROOT / "engine/Project-Instructions.txt").read_text().strip()),
         style=(release_base or "downloads/") + quote(ART_PACK),
         kit=(release_base or "downloads/") + quote(KIT),
@@ -107,7 +109,7 @@ def build(output, repo):
         ),
         repository_link=f'<a href="{github}">GitHub repository ↗</a>' if github else "",
     )
-    for page in ("index", "feedback"):
+    for page in ("index",):
         template = (SITE / f"{page}.template.html").read_text()
         html = re.sub(r"\{\{([a-z_]+)\}\}", lambda m: values[m.group(1)], template)
         if "{{" in html:

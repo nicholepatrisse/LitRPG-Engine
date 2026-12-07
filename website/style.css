@@ -105,9 +105,3 @@ cite{display:block;margin-top:.55rem;font:600 .78rem var(--sans);color:var(--mut
 @media(max-width:520px){.wrap{width:calc(100% - 2rem)}.header-inner{flex-direction:column;align-items:flex-start;gap:0;padding-top:.5rem}nav{width:100%;justify-content:space-between;gap:.2rem}nav a{font-size:.8rem}.campaign-grid,.preferences-grid{grid-template-columns:1fr}.feature-strip .wrap{grid-template-columns:repeat(2,1fr);font-size:.88rem}.hero h1{font-size:clamp(4.6rem,23vw,7rem)}.hero picture img{object-position:54% 50%}.template-line,.art-card figcaption{align-items:flex-start;flex-direction:column}.steps li{grid-template-columns:1.45rem minmax(0,1fr);gap:.5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.feedback-form{display:grid;gap:.5rem;max-width:39rem;margin-bottom:1.25rem}
-.feedback-form label{font-weight:700;margin-top:.55rem}
-.feedback-form input,.feedback-form select,.feedback-form textarea{width:100%;border:1px solid #927a58;border-radius:.18rem;background:#fff9ef;color:var(--ink);font:inherit;min-height:44px;padding:.5rem .65rem}
-.feedback-form textarea{resize:vertical}
-.feedback-form+.issue-link{margin-top:1rem}
-button:disabled{opacity:.7;cursor:default}
