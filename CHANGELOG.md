@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.2 · Community Playtest
+
+- The portal and Player Handbook put the art-reference setup before the first game. Project instructions mention the master during setup if it is missing and allow text play to continue.
+
 ## v0.2.1 · Community Playtest
 
 - Show a portrait option for each identifiable character when introduced. Approved portraits supply the likeness for later illustrations and carry across checkpoints.

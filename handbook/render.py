@@ -122,8 +122,9 @@ y=section('install','Quick-start installation','Setup')
 y=art('install',y,162)-12
 y=block('1. Download the files','Get '+link('02_PLAY_RULES.md',href('02_PLAY_RULES.md'))+' and '+link('03_CAMPAIGN_STATE.md',href('03_CAMPAIGN_STATE.md'))+'. The '+link('Complete Kit ZIP',href(f'LitRPG-Engine-v{options.version}-Complete-Kit.zip'))+' contains both. Extract the ZIP before setup and keep the original filenames.',y)
 y=block('2. Create a Project and paste its instructions','Open '+link('ChatGPT','https://chatgpt.com/')+' and create a new Project. In its settings or instructions menu, paste the full text from '+link('Project Instructions.txt',href('Project-Instructions.txt'))+' into <b>Project instructions</b> and save.',y)
-y=block('3. Add the runtime sources','Upload the two Markdown files individually in Project Sources. Optionally download the '+link('art reference ZIP',href(f'LitRPG-Engine-v{options.version}-Art-References.zip'))+' and upload the desired PNGs for image generation.',y)
-y=block('4. Open a new chat inside the Project','Type <b>New game</b> or paste a complete starter prompt from this handbook. Detailed Creator is the default. Say <b>Quick Start</b> to begin right away, or provide a character description and choose <b>Custom Concept</b>.',y)
+y=block('3. Add the runtime sources','Upload the two Markdown files individually in Project Sources.',y)
+y=block('4. Install the art references','Before the first portrait, extract the '+link('Art References ZIP',href(f'LitRPG-Engine-v{options.version}-Art-References.zip'))+' and add <b>STYLE_MASTER.png</b> and the matching portrait or scene references to Project Sources. If the image tool cannot use a Project copy, attach the needed PNG in chat. You can start in text while art is deferred.',y)
+y=block('5. Open a new chat inside the Project','Type <b>New game</b> or paste a complete starter prompt from this handbook. Detailed Creator is the default. Say <b>Quick Start</b> to begin right away, or provide a character description and choose <b>Custom Concept</b>.',y)
 p('Setup takes about five minutes before character creation. Menu names and tool availability may vary. '+link('Official ChatGPT Projects guide','https://learn.chatgpt.com/docs/projects')+'.',y,'small')
 end()
 

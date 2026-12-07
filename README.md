@@ -1,6 +1,6 @@
 # LitRPG Engine
 
-An illustrated sandbox RPG that runs inside ChatGPT Projects. Create a character, explore an original world, and choose any plausible action. The game engine, handbook, and web portal are packaged here for the **v0.2.1 Community Playtest**.
+An illustrated sandbox RPG that runs inside ChatGPT Projects. Create a character, explore an original world, and choose any plausible action. The game engine, handbook, and web portal are packaged here for the **v0.2.2 Community Playtest**.
 
 ## Install and play
 
