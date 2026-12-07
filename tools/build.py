@@ -34,12 +34,12 @@ ART_REFERENCES = (
     "STYLE_MALE_PORTRAIT.png", "STYLE_MASTER.png", "STYLE_SAFE_ROOM.png",
 )
 HANDBOOK = f"LitRPG-Engine-v{VERSION}-Player-Handbook.pdf"
-STYLES = {
-    "foreclosed": "Modern commuters, alien merchants and impossible architecture at an American city intersection",
-    "grand": "Evening revelers gather along a glamorous canal with waterfront restaurants",
-    "drowned": "Decorated ships meet in a floating port beneath a storm-lit sky",
-    "wild": "An enormous creature crosses a lush, uncharted frontier near expedition camps",
-    "midnight": "A jewel-toned auction gallery lights up the moonlit city",
+CAMPAIGN_ART = {
+    "foreclosed": "A bus driver meets an interdimensional claims adjuster holding a treasure chest",
+    "grand": "An adventurer offers a sealed invitation at a candlelit canal restaurant",
+    "drowned": "Two sailors discover a golden diadem held by a submerged marble hand",
+    "wild": "A frontier explorer meets the gaze of an enormous antlered creature",
+    "midnight": "A bidder raises a paddle as an auctioneer presents a glowing emerald relic",
 }
 
 def section_copy():
@@ -48,7 +48,7 @@ def section_copy():
     for key, title, tagline, intro, prompt in campaigns:
         description = "".join(f"<p>{escape(paragraph)}</p>" for paragraph in intro)
         cards.append(f"""<article class="campaign-card">
-<img src="assets/{key}.webp" width="900" height="506" loading="lazy" alt="{escape(STYLES[key])}">
+<img src="assets/{key}.webp" width="900" height="506" loading="lazy" alt="{escape(CAMPAIGN_ART[key])}">
 <div class="campaign-body"><h3>{escape(title)}</h3><p class="eyebrow">{escape(tagline)}</p>{description}
 <div class="actions"><button class="button gold" type="button" data-copy="prompt-{key}">Copy campaign prompt</button></div>
 <details class="copy-panel"><summary>Read or select the complete prompt</summary><pre id="prompt-{key}" tabindex="0">{escape(prompt)}</pre></details></div></article>""")
@@ -84,8 +84,10 @@ def build(output, repo):
         copyfile(ROOT / source, downloads / filename)
     for name in ("style.css", "portal.js", "feedback.js", "assets/mark.svg"):
         copyfile(SITE / name, output / name)
-    for key in ("start", "install", "player", "customize", *STYLES):
+    for key in ("start", "install", "player", "customize"):
         render_image(ART / f"{key}.png", assets / f"{key}.webp", max_width=1600 if key == "start" else 960)
+    for key in CAMPAIGN_ART:
+        render_image(ART / "handbook" / f"{key}.png", assets / f"{key}.webp")
     render_image(ART / "start.png", assets / "start-small.webp", size=(640,780))
     render_image(ART / "STYLE_MASTER.png", assets / "master.webp", max_width=1100)
 
