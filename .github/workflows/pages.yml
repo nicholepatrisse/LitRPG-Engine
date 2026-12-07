@@ -6,6 +6,10 @@ on:
         description: Published release tag approved for Pages deployment
         required: true
         type: string
+      use_current_site:
+        description: Deploy site-only updates from the selected branch with the existing release downloads
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -20,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: refs/tags/${{ inputs.tag }}
+          ref: ${{ inputs.use_current_site && github.sha || format('refs/tags/{0}', inputs.tag) }}
       - name: Require the approved published release
         run: |
           test "$TAG" = "v$(cat VERSION)"
