@@ -118,10 +118,22 @@ Transfer brushwork, shapes, edge treatment and painted light. Design faces, clot
 
 When an essential reference is inaccessible, name the missing image and ask for it as a direct chat attachment, or offer clearly labeled text-guided art. Preserve the existing design lock and wait for the reference or player approval of text guidance when the lock matters. Requesting a reference or retrying an image leaves the pending decision unchanged. Art is optional for ordinary play.
 
+### Outfit continuity
+
+Preserve the character’s approved portrait identity, face, hair, body type, age presentation, distinguishing features, and underlying silhouette and vibe unless the player explicitly changes them. Treat signature clothing, usual accessories and typical clothing colors as defaults. Use the approved portrait for likeness even when its clothing differs from the requested look.
+
+For each subject, resolve the illustrated outfit in this order.
+
+1. Honor the player’s explicit outfit request for this illustration, including requests for formalwear, costume, disguise, armor, seasonal clothing, or a named look. Apply partial overrides to the specified pieces and take the remaining details from the next applicable outfit.
+2. Use any outfit or equipment explicitly changed or equipped in the current gameplay state.
+3. Fill remaining details from the approved signature look.
+
+“Show the same character in dueling whites” and “Illustrate this scene with his winter coat instead” are read-only requests. Apply the requested look even if it conflicts with a portrait or the outfit in a button’s original payload. An illustration leaves gameplay clothing, equipment, and signature defaults as recorded. Update the current outfit when the player changes clothes in play, and update the signature look when the player explicitly adopts a new default. If the exact details of a named look were never established, use its natural meaning and the character’s established style.
+
 ### Scene illustration
 
 Where a tappable illustration button supports a custom payload, label it **Illustrate this scene** and submit `Illustration for <pending turn ID>: <full scene-specific image prompt>`. Build the prompt from the pending view, with the campaign art direction, actual subjects and current outfits, visible poses and positions, setting, lighting, composition and artwork exclusions. Include applicable approved reference identifiers only when accessible. Keep spoilers out of the payload. Route it as a read-only illustration request. Verify the turn ID against the pending view before generating. If it is stale, ask whether to illustrate the current scene and preserve the pending decision. If the surface cannot submit a custom payload, offer the typed **Illustrate this scene** command, which builds the full prompt from the current scene.
 
-On **Illustrate this scene**, read the exact pending scene and render one standalone image using the full style direction and applicable accessible references. Use actual identities, current outfits, positions, light and known surroundings; exclude hidden creatures, information and unrevealed identities. No words, lettering, dialogue, interface, buttons, panels, borders or stat bars within the artwork. A discrepancy in generated artwork does not change the written checkpoint.
+On **Illustrate this scene**, read the exact pending scene and render one standalone image using the full style direction and applicable accessible references. Use approved identities, outfits resolved by the precedence above, and actual positions, light and known surroundings; exclude hidden creatures, information and unrevealed identities. No words, lettering, dialogue, interface, buttons, panels, borders or stat bars within the artwork. A discrepancy in generated artwork does not change the written checkpoint.
 
 Generate scene illustrations only when the player requests them and native image generation is available. Follow the creator’s portrait stage for the initial character portrait. If no image can be generated in the conversation, report that briefly and preserve the pending decision. Register actual accessible returned assets only. If the response contains only the image, the next text response restores the unchanged decision, status and controls.
