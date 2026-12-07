@@ -175,7 +175,7 @@ end()
 y=section('art','Illustrating the adventure','Visual direction')
 y=art('master',y,245)-10
 y=block('Use the approved style master','Extract the '+link('art reference ZIP',href(f'LitRPG-Engine-v{options.version}-Art-References.zip'))+' and upload <b>STYLE_MASTER.png</b> plus any relevant references, or attach an image directly to the gameplay chat. Let its opaque gouache strokes, expressive faces, matte surfaces, and atmospheric depth guide the rendering. Ask the director to keep the technique while drawing the world and outfits from your campaign.',y)
-y=block('Approve your hero’s portrait','Settle appearance and signature outfit in character creation. When image generation is available, the creator can render a draft for approval. Approve a specific result and keep that portrait with its own campaign. Preview extra variants by request.',y)
+y=block('Approve your hero’s portrait','Settle appearance and signature outfit in character creation. The creator needs the style master as a visual input to render a reference-matched draft. If it is inaccessible, attach the PNG in chat or continue in text. Approve a specific result and keep that portrait with its own campaign. Preview extra variants by request.',y)
 y=block('Request the current scene','Type <b>Illustrate this scene</b> to generate art of the pending scene. If a reference is inaccessible, attach it directly or authorize written guidance. For a one-off look, try “Illustrate her in a silver evening gown.” The request takes precedence for that image, with the approved likeness and the campaign’s recorded clothes preserved.',y)
 p(link('Download the art reference guide',href('Art-Reference-Guide.md'))+'.',y,'small')
 end()

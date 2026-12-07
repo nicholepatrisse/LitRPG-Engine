@@ -1,6 +1,6 @@
 # Painterly Graphic Dungeon Punk
 
-STYLE_MASTER.png is the approved style anchor. It depicts original, non-canonical subjects in a flooded civic concourse. Use it as optional art guidance across portraits, environments and action scenes. Upload the PNG individually to your ChatGPT Project or attach it in the gameplay chat if the image tool cannot access the Project source.
+STYLE_MASTER.png is the approved style anchor. It depicts original, non-canonical subjects in a flooded civic concourse. Use it as the required visual input for reference-matched portraits, environments and action scenes. Add the matching reference when supported. Text play can continue without the images. Upload the PNG individually to your ChatGPT Project or attach it in the gameplay chat if the image tool cannot access the Project source.
 
 Use broad angular gouache strokes, matte color masses, selectively crisp facial features and expressive poses. Build depth with atmospheric value shifts and rich, scene-specific colors. Keep signage abstract and artwork free of text and interface elements. Carry this rendering treatment from scene to scene while drawing the actual campaign's characters, clothes and places.
 

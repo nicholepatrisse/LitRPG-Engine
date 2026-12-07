@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.0 · Community Playtest
+
+- The first Detailed Creator portrait, later previews, and scene art use the actual style master, with the closest portrait or scene reference when supported.
+- If the master is inaccessible, the director asks for the PNG and offers to continue in text. Text-guided art requires explicit opt-in.
+- The director checks for angular gouache shapes, matte surfaces, and crisp shadows and retries once when a draft drifts from the reference style.
+
 ## v0.1.0 · Community Playtest
 
 - Initial GitHub distribution snapshot for the chat-native LitRPG Engine.
