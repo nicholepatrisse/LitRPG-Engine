@@ -7,7 +7,7 @@ from zipfile import ZipFile
 
 from pypdf import PdfReader
 
-from build import HANDBOOK, ITEMS, KIT, ROOT, VERSION
+from build import ART_PACK, ART_REFERENCES, HANDBOOK, ITEMS, KIT, ROOT, VERSION
 from starter_content import read_starters
 
 class Document(HTMLParser):
@@ -47,7 +47,7 @@ def folded(text):
 
 def verify(output, repo):
     downloads = output / "downloads"
-    local_assets = {KIT, HANDBOOK, *(name for name, _ in ITEMS.values())}
+    local_assets = {KIT, HANDBOOK, ART_PACK, *(name for name, _ in ITEMS.values())}
     base = f"https://github.com/{repo}/releases/download/v{VERSION}/" if repo else ""
     docs = {name: Document(output / name) for name in ("index.html", "feedback.html")}
     for name, doc in docs.items():
@@ -96,6 +96,14 @@ def verify(output, repo):
                     continue
                 assert not base or url.startswith(base), url
                 assert unquote(url.removeprefix(base)) in local_assets, url
+
+    with ZipFile(downloads / ART_PACK) as art:
+        assert art.testzip() is None
+        assert set(art.namelist()) == {*ART_REFERENCES, "Art-Reference-Guide.md", "LICENSE"}
+        for filename in ART_REFERENCES:
+            assert art.read(filename) == (ROOT / "art" / filename).read_bytes(), filename
+        assert art.read("Art-Reference-Guide.md") == (ROOT / "art/README.md").read_bytes()
+        assert art.read("LICENSE") == (ROOT / "LICENSE").read_bytes()
 
     with ZipFile(downloads / KIT) as archive:
         assert archive.testzip() is None

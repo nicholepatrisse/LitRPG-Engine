@@ -122,7 +122,7 @@ y=section('install','Quick-start installation','Setup')
 y=art('install',y,162)-12
 y=block('1. Download the files','Get '+link('02_PLAY_RULES.md',href('02_PLAY_RULES.md'))+' and '+link('03_CAMPAIGN_STATE.md',href('03_CAMPAIGN_STATE.md'))+'. The '+link('Complete Kit ZIP',href(f'LitRPG-Engine-v{options.version}-Complete-Kit.zip'))+' contains both. Extract the ZIP before setup and keep the original filenames.',y)
 y=block('2. Create a Project and paste its instructions','Open '+link('ChatGPT','https://chatgpt.com/')+' and create a new Project. In its settings or instructions menu, paste the full text from '+link('Project Instructions.txt',href('Project-Instructions.txt'))+' into <b>Project instructions</b> and save.',y)
-y=block('3. Add the runtime sources','Upload the two Markdown files individually in Project Sources. Optionally add the '+link('approved style master',href('STYLE_MASTER.png'))+' for image generation.',y)
+y=block('3. Add the runtime sources','Upload the two Markdown files individually in Project Sources. Optionally download the '+link('art reference ZIP',href(f'LitRPG-Engine-v{options.version}-Art-References.zip'))+' and upload the desired PNGs for image generation.',y)
 y=block('4. Open a new chat inside the Project','Type <b>New game</b> or paste a complete starter prompt from this handbook. Detailed Creator is the default. Say <b>Quick Start</b> to begin right away, or provide a character description and choose <b>Custom Concept</b>.',y)
 p('Setup takes about five minutes before character creation. Menu names and tool availability may vary. '+link('Official ChatGPT Projects guide','https://learn.chatgpt.com/docs/projects')+'.',y,'small')
 end()
@@ -174,7 +174,7 @@ end()
 
 y=section('art','Illustrating the adventure','Visual direction')
 y=art('master',y,245)-10
-y=block('Use the approved style master','Upload '+link('STYLE_MASTER.png',href('STYLE_MASTER.png'))+' to your Project or attach it to the gameplay chat. Let its opaque gouache strokes, expressive faces, matte surfaces, and atmospheric depth guide the rendering. Ask the director to keep the technique while drawing the world and outfits from your campaign.',y)
+y=block('Use the approved style master','Extract the '+link('art reference ZIP',href(f'LitRPG-Engine-v{options.version}-Art-References.zip'))+' and upload <b>STYLE_MASTER.png</b> plus any relevant references, or attach an image directly to the gameplay chat. Let its opaque gouache strokes, expressive faces, matte surfaces, and atmospheric depth guide the rendering. Ask the director to keep the technique while drawing the world and outfits from your campaign.',y)
 y=block('Approve your hero’s portrait','Settle appearance and signature outfit in character creation. When image generation is available, the creator can render a draft for approval. Approve a specific result and keep that portrait with its own campaign. Preview extra variants by request.',y)
 y=block('Request the current scene','Type <b>Illustrate this scene</b> to generate art of the pending scene. If a reference is inaccessible, attach it directly or authorize written guidance. The current written appearance and outfit guide continuity.',y)
 p(link('Download the art reference guide',href('Art-Reference-Guide.md'))+'.',y,'small')

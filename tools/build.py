@@ -21,13 +21,18 @@ ITEMS = {
     "rules": ("02_PLAY_RULES.md", "engine/02_PLAY_RULES.md"),
     "state": ("03_CAMPAIGN_STATE.md", "engine/03_CAMPAIGN_STATE.md"),
     "instructions": ("Project-Instructions.txt", "engine/Project-Instructions.txt"),
-    "style": ("STYLE_MASTER.png", "art/STYLE_MASTER.png"),
     "art_guide": ("Art-Reference-Guide.md", "art/README.md"),
     "feedback": ("Playtest-Feedback.md", "feedback/Feedback Form.md"),
     "issue_guide": ("Report-a-Gameplay-Issue.md", "feedback/Reporting a Gameplay Issue.md"),
     "changelog": ("CHANGELOG.md", "CHANGELOG.md"),
 }
 KIT = f"LitRPG-Engine-v{VERSION}-Complete-Kit.zip"
+ART_PACK = f"LitRPG-Engine-v{VERSION}-Art-References.zip"
+ART_REFERENCES = (
+    "STYLE_BIOME.png", "STYLE_COMBAT.png", "STYLE_CREATURES.png",
+    "STYLE_DUNGEON.png", "STYLE_FEMALE_PORTRAIT.png", "STYLE_INTIMACY.png",
+    "STYLE_MALE_PORTRAIT.png", "STYLE_MASTER.png", "STYLE_SAFE_ROOM.png",
+)
 HANDBOOK = f"LitRPG-Engine-v{VERSION}-Player-Handbook.pdf"
 STYLES = {
     "foreclosed": "Modern commuters, alien merchants and impossible architecture at an American city intersection",
@@ -91,6 +96,7 @@ def build(output, repo):
     values.update(
         version=VERSION, starters=starters, adjustments=adjustments,
         project_text=escape((ROOT / "engine/Project-Instructions.txt").read_text().strip()),
+        style=(release_base or "downloads/") + quote(ART_PACK),
         kit=(release_base or "downloads/") + quote(KIT),
         handbook=(release_base or "downloads/") + quote(HANDBOOK),
         issues_link=(
@@ -111,8 +117,13 @@ def build(output, repo):
         sys.executable, str(ROOT / "handbook" / "render.py"), "--output",
         str(downloads / HANDBOOK), "--version", VERSION, "--download-base", release_base,
     ], check=True)
+    with ZipFile(downloads / ART_PACK, "w", ZIP_DEFLATED) as archive:
+        for filename in ART_REFERENCES:
+            archive.write(ART / filename, filename)
+        archive.write(ART / "README.md", "Art-Reference-Guide.md")
+        archive.write(ROOT / "LICENSE", "LICENSE")
     with ZipFile(downloads / KIT, "w", ZIP_DEFLATED) as archive:
-        for name in [*(filename for filename, _ in ITEMS.values()), HANDBOOK]:
+        for name in [*(filename for filename, _ in ITEMS.values()), HANDBOOK, ART_PACK]:
             archive.write(downloads / name, name)
         archive.write(ROOT / "LICENSE", "LICENSE")
 

@@ -5,7 +5,7 @@ The original LitRPG Engine release material is licensed under [Creative Commons 
 | Material | Credit and provenance |
 | --- | --- |
 | Engine, authored adventures, handbook, website, and build source | Original LitRPG Engine project material |
-| STYLE_MASTER.png | Approved original LitRPG Engine style reference |
+| Art reference ZIP | Nine original style images from the supplied project-upload set, including the approved style master |
 | Website and handbook illustrations | Original generated artwork created for the LitRPG Engine release |
 | Pillow, ReportLab, and pypdf | External build dependencies under their own licenses |
 
