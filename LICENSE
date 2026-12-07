@@ -1,11 +1,12 @@
-LitRPG Engine distribution review
+LitRPG Engine — Creative Commons Attribution 4.0 International
+SPDX-License-Identifier: CC-BY-4.0
 
-No public license has been granted by this review copy. Rights in the engine
-text, campaign writing, site source, and artwork remain with their respective
-rights holders. Public distribution and downstream reuse terms require
-approval from the applicable rights holders before publication.
+The original material in the LitRPG Engine release, including the engine text,
+campaigns, handbook, artwork, website, and build source, is licensed under
+Creative Commons Attribution 4.0 International to the extent rights apply.
 
-Third-party build dependencies retain their own licenses. They are installed
-by the maintainer at build time and are not bundled into the installation kit.
+Credit the LitRPG Engine project, link to the license, and indicate any changes.
+License: https://creativecommons.org/licenses/by/4.0/
+Legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-See RIGHTS.md for the artwork audit and the release approval items.
+Third-party build dependencies retain their own licenses.

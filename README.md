@@ -33,7 +33,7 @@ Open http://127.0.0.1:8765. The generated portal and player downloads are in `di
 
 ## Release after approval
 
-1. Confirm public distribution rights and replace the review-only license terms. See [RIGHTS.md](RIGHTS.md).
+1. Review the release as packaged. The original project material is licensed under [CC BY 4.0](LICENSE). See [credits and scope](RIGHTS.md).
 2. Push this clean repository to the approved GitHub owner and repository, then configure Pages to use **GitHub Actions** and enable Issues. Keep the repository and release unpublished until authorized.
 3. Create and push a fresh tag matching `VERSION`, such as `v0.1.0`. Run **Prepare release draft** for that tag. Review the draft's PDFs, ZIP, and companion files before publishing the release in GitHub.
 4. Once the release is public, run **Deploy GitHub Pages** for the same tag. The site links to immutable-by-practice versioned release URLs. Check the deployed site and downloads while signed out.

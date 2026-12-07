@@ -89,6 +89,8 @@ draw(f'COMMUNITY PLAYTEST  /  v{options.version}',left,694,'Helvetica-Bold',10,g
 draw('LitRPG Engine',left,611,'Times-Bold',61,'#fff3df')
 draw('Player Handbook',left,548,'Times-Italic',43,gold)
 draw('An illustrated sandbox RPG for ChatGPT Projects',left,116,'Times-Roman',17,'#fff3df')
+draw('LitRPG Engine project / CC BY 4.0',left,99,'Helvetica',8,gold)
+c.linkURL('https://creativecommons.org/licenses/by/4.0/',(left,97,left+143,108),relative=0,thickness=0)
 c.setStrokeColor(color(gold));c.line(left,91,right,91)
 draw('OPEN THE HANDBOOK  ›',left,61,'Helvetica-Bold',10,gold)
 c.linkRect('','contents',(left,54,left+166,77),relative=0,thickness=0)

@@ -92,7 +92,7 @@ def verify(output, repo):
                 assert 0 <= pdf.get_page_number(link["/Dest"][0].get_object()) < len(pdf.pages)
             elif "/A" in link:
                 url = str(link["/A"]["/URI"])
-                if url in {"https://chatgpt.com/", "https://learn.chatgpt.com/docs/projects"}:
+                if url in {"https://chatgpt.com/", "https://learn.chatgpt.com/docs/projects", "https://creativecommons.org/licenses/by/4.0/"}:
                     continue
                 assert not base or url.startswith(base), url
                 assert unquote(url.removeprefix(base)) in local_assets, url
