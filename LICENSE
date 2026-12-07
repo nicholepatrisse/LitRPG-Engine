@@ -1,0 +1,11 @@
+LitRPG Engine distribution review
+
+No public license has been granted by this review copy. Rights in the engine
+text, campaign writing, site source, and artwork remain with their respective
+rights holders. Public distribution and downstream reuse terms require
+approval from the applicable rights holders before publication.
+
+Third-party build dependencies retain their own licenses. They are installed
+by the maintainer at build time and are not bundled into the installation kit.
+
+See RIGHTS.md for the artwork audit and the release approval items.

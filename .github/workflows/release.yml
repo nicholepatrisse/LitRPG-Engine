@@ -1,0 +1,37 @@
+name: Prepare release draft
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing version tag to package (for example v0.1.0)
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency: draft-${{ inputs.tag }}
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Confirm release tag is unused
+        run: |
+          test "$TAG" = "v$(cat VERSION)"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[].tag_name' > "$RUNNER_TEMP/litrpg-release-tags"
+          if grep -Fxq "$TAG" "$RUNNER_TEMP/litrpg-release-tags"; then
+            echo "A release already exists for $TAG."
+            exit 1
+          fi
+      - run: pip install -r requirements.txt
+      - run: python tools/build.py --repo "$GITHUB_REPOSITORY"
+      - run: python tools/verify.py --repo "$GITHUB_REPOSITORY"
+      - name: Create draft with versioned player files
+        run: gh release create "$TAG" --verify-tag --draft --prerelease --title "LitRPG Engine $TAG" --notes-file CHANGELOG.md dist/downloads/*

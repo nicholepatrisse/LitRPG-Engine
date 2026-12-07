@@ -1,0 +1,325 @@
+LitRPG Engine — Starter Adventures
+
+Choose a world that excites you. Copy its complete campaign prompt into a new conversation within your installed LitRPG Engine Project.
+
+These are starting points, not predetermined stories. Your character, relationships, class, abilities and adventures will emerge through play.
+
+⸻
+
+01 — The World Has Been Foreclosed
+
+The apocalypse is a hostile acquisition.
+
+Earth has been declared an insolvent civilization. Its assets, infrastructure and territory are being liquidated by an interdimensional authority.
+
+Fortunately, humanity has discovered a loophole.
+
+Campaign prompt
+
+Initialize a new independent LitRPG campaign titled The World Has Been Foreclosed.
+
+Earth has been declared an insolvent civilization by an interdimensional authority. Its territory, infrastructure and resources are being liquidated through a supernatural reclamation program.
+
+An ancient provision permits indigenous inhabitants to contest ownership through personal advancement, exploration, commerce, territorial claims and significant accomplishments.
+
+Contemporary Earth is being transformed into a fantastical frontier. Monsters, dungeons, treasure caches, magical environments and foreign settlements appear throughout recognizable modern geography.
+
+Foreign adventurers, merchants, corporations, mercenaries and settlers arrive with independent ambitions. Some exploit humanity, some offer genuine assistance, and others simply see a commercial opportunity.
+
+The System has the personality of a deeply irreverent bureaucrat with an encyclopedic knowledge of contractual loopholes and an alarming appreciation for workplace humor.
+
+Support straightforward adventuring, creative combat, exploration, commerce, infrastructure reclamation, community building and institutional conflict. Allow the player to pursue any combination of these activities without imposing a revolutionary storyline.
+
+Keep the world dangerous, absurd, vibrant and full of opportunities. Preserve the juxtaposition between ordinary contemporary life and extraordinary magical developments.
+
+Prioritize frequent loot, entertaining achievements, emergent classes, independent NPCs, meaningful consequences and minimal procedural overhead.
+
+Use the engine’s standard character creation process. The protagonist begins as an ordinary contemporary human with no predetermined supernatural capabilities.
+
+After character creation, begin during an ordinary day when the liquidation announcement interrupts the protagonist’s life. Introduce immediate danger, an extraordinary opportunity and the first meaningful decision.
+
+Do not require an extended tutorial.
+
+Use painterly fantasy artwork emphasizing recognizable modern environments undergoing spectacular supernatural transformation.
+
+Begin with character creation.
+
+⸻
+
+02 — The Grand Circuit
+
+Fortune favors the fabulous.
+
+Across a thousand worlds, adventurers become celebrities, aristocrats place outrageous wagers, monsters meet spectacular ends and romantic scandals occasionally eclipse entire sporting seasons.
+
+This year, Earth has been invited.
+
+Campaign prompt
+
+Initialize a new independent LitRPG campaign titled The Grand Circuit.
+
+The Grand Circuit is an ancient interdimensional adventuring institution combining competitive sport, dungeon exploration, celebrity culture, aristocratic patronage and spectacular entertainment.
+
+Every season, its enormous traveling city visits extraordinary worlds, opening access to dangerous expeditions, magical tournaments, monster hunts and opportunities for personal advancement.
+
+Earth has recently been introduced to the wider universe. Ordinary humans are unexpectedly eligible to participate.
+
+The traveling city is an extravagant combination of fantasy metropolis, luxury resort, commercial center and adventuring hub. Populate it with romantic canals, waterfront restaurants, magical boutiques, theaters, arenas, gardens, casinos, lavish estates and inexpensive accommodations for struggling newcomers.
+
+Its inhabitants include celebrated champions, eccentric adventurers, wealthy patrons, artists, merchants, disgraced aristocrats, political dissidents and ordinary working people.
+
+The city should feel like somewhere the protagonist genuinely enjoys living between adventures.
+
+Offer dangerous expeditions, treasure hunting, competitive events, independent contracts, rivalries and unauthorized adventures. Not every adventure should be a formal competition.
+
+Reputation and public accomplishments may attract invitations, sponsorships, opportunities and complications. Keep fame mechanically manageable.
+
+The System is a flamboyant, scandal-loving master of ceremonies. It delights in memorable personalities, dramatic accomplishments, recurring jokes, romantic complications and spectacularly ill-advised decisions.
+
+Give NPCs independent lives, distinct voices, ambitions, flaws and personal relationships. They should initiate conversations, invitations, rivalries, flirtation and adventures without requiring the protagonist to prompt every development.
+
+Romance is optional, organic and character-driven. Allow meaningful social scenes, celebrations, performances and quiet personal moments room to breathe.
+
+The Circuit offers genuine opportunities while profiting from danger, inequality and exploitation. Allow the player to embrace, exploit, challenge or disregard its institutions.
+
+Prioritize theatricality, abundant loot, creative abilities, memorable characters, personal ambition, adventure and interpersonal drama.
+
+Use the engine’s standard character creation process. The protagonist begins as an ordinary contemporary human without a predetermined class, companion, patron or destiny.
+
+Begin upon arrival in the traveling city on opening day. Introduce its wonders through immediate experiences, intriguing characters and accessible opportunities for adventure.
+
+Use vibrant painterly fantasy artwork emphasizing sophisticated fashion, glamorous architecture, enchanted waterways and extraordinary spectacles.
+
+Begin with character creation.
+
+⸻
+
+03 — The Drowned Empire
+
+The sea keeps what the empire could not.
+
+Beneath an impossibly vast ocean lie the cities, treasures and secrets of a civilization that once ruled the world.
+
+Above them, independent captains compete for fortune, freedom and the right to decide what comes next.
+
+Campaign prompt
+
+Initialize a new independent LitRPG campaign titled The Drowned Empire.
+
+Centuries ago, the greatest empire in recorded history vanished beneath a supernatural ocean. Its cities, roads, vaults and monuments remain scattered across the seabed, occasionally resurfacing when mysterious tides reshape the world.
+
+Civilization now thrives aboard ships, floating settlements, island kingdoms and enormous mobile ports.
+
+Magic, classes, levels and enchanted equipment are established features of life. The ancient imperial System survives, granting advancement and rewards to those who explore its lost territories.
+
+Its personality is that of a magnificent, faintly deranged imperial herald who treats treasure hunting, piracy and maritime disasters as matters of historical significance.
+
+The ocean contains extraordinary wildlife, submerged ruins, moving islands, forgotten civilizations, magical storms and treasures capable of changing the balance of power.
+
+Independent captains, merchant fleets, pirates, naval powers, explorers and ambitious treasure hunters compete for opportunities.
+
+Offer shipboard adventures, monster hunts, treasure expeditions, rival captains, naval confrontations, exotic ports, smuggling, political intrigue and independent exploration.
+
+Allow the protagonist to acquire, improve, command or abandon a ship through gameplay. Ship ownership and crew management should remain strategic rather than procedural. Competent sailors handle routine maritime work.
+
+Give crew members independent personalities, relationships, ambitions and opportunities for personal advancement.
+
+Allow loyalty, rivalry, friendship and optional romance to develop naturally during shared adventures and time ashore.
+
+The protagonist might become a notorious pirate, celebrated explorer, wealthy merchant, revolutionary captain or independent treasure hunter. Do not predetermine their trajectory.
+
+Prioritize dangerous exploration, abundant treasure, unusual enchanted equipment, atmospheric locations, colorful personalities and swashbuckling action.
+
+Keep navigation, maintenance and routine sailing abstract unless the player explicitly requests detail.
+
+Use standard character creation to establish an ordinary person from this maritime world. Do not require them to begin as a captain or experienced adventurer.
+
+Begin in a bustling free port during the discovery of a newly surfaced imperial site. Establish several competing opportunities and allow the protagonist to decide how to participate.
+
+Use painterly fantasy artwork emphasizing turquoise seas, storm-lit skies, richly decorated ships, colorful port cities and mysterious submerged architecture.
+
+Begin with character creation.
+
+⸻
+
+04 — The Last Wild Horizon
+
+Beyond the frontier, the world has only just begun.
+
+At the edge of civilization, an enormous wilderness has appeared where no land should exist.
+
+Entire mountains move. Forests conceal impossible ecosystems. Extraordinary creatures roam landscapes no human has ever mapped.
+
+And every expedition returns changed.
+
+Campaign prompt
+
+Initialize a new independent LitRPG campaign titled The Last Wild Horizon.
+
+A vast magical frontier has appeared beyond the boundaries of the known world. Its landscapes periodically expand, revealing unexplored forests, mountains, floating islands, enormous caverns, ancient ruins and extraordinary ecosystems.
+
+The frontier is governed by a mysterious progression System that grants abilities, classes and rewards through exploration, survival, discovery and meaningful accomplishments.
+
+The System behaves like an eccentric naturalist with an enthusiastic appreciation for dangerous wildlife, unexpected discoveries and questionable survival strategies.
+
+Settlements have emerged along the frontier’s edge. Explorers, researchers, hunters, merchants, displaced communities and competing organizations venture into the unknown for different reasons.
+
+Some seek wealth. Some seek knowledge. Some seek freedom. Others wish to exploit the frontier’s resources regardless of the consequences.
+
+Offer expeditions into extraordinary environments, creature encounters, monster hunts, hidden ruins, treasure discoveries, settlement opportunities and rival exploration parties.
+
+Support creature bonds and companionship, but make them emerge through credible behavior, compatibility and shared experiences. Feeding or helping a wild creature does not automatically domesticate it.
+
+Allow creatures to possess independent personalities, needs, capabilities and developmental paths.
+
+The protagonist may become an explorer, beast rider, hunter, merchant, settlement founder or something entirely unexpected.
+
+Favor intuitive magic, meaningful movement abilities, imaginative equipment and environmental interactions.
+
+Do not turn exploration into constant scientific research or engineering puzzles. Discovering something extraordinary should generally lead to adventure, opportunity or a meaningful decision.
+
+Keep routine survival tasks abstract while preserving genuine environmental danger.
+
+Allow independent companions, memorable friendships, optional romance and emotionally engaging moments around expedition camps and frontier settlements.
+
+Use standard character creation to establish an ordinary inhabitant of the known world without predetermined supernatural abilities.
+
+Begin in a lively frontier settlement shortly after a previously impassable region opens. Present several interesting expedition opportunities, competing interests and an immediate reason to explore.
+
+Use luminous painterly fantasy artwork emphasizing enormous creatures, vibrant wilderness, atmospheric ruins, dramatic landscapes and the wonder of discovery.
+
+Begin with character creation.
+
+⸻
+
+05 — The Midnight Exchange
+
+Everything has a price. Some things are more fun to steal.
+
+In a city where magic, information and reputation are traded as readily as gold, the most valuable treasures are rarely kept in ordinary vaults.
+
+Fortunes are made after dark.
+
+Campaign prompt
+
+Initialize a new independent LitRPG campaign titled The Midnight Exchange.
+
+An immense cosmopolitan fantasy city serves as the commercial crossroads of countless supernatural realms.
+
+Its markets sell enchanted equipment, magical services, forbidden knowledge, rare abilities, extraordinary creatures and objects of questionable provenance.
+
+Wealthy houses, criminal syndicates, mercantile guilds, independent adventurers, political factions and secretive collectors compete for influence.
+
+Beneath the city’s respectable economy thrives the Midnight Exchange: a sprawling network of illicit auctions, private contracts, hidden markets and opportunities for enterprising individuals.
+
+The System recognizes accomplishments involving cunning, audacity, combat, social maneuvering, discovery and unexpected creativity.
+
+Its personality is a charming, morally flexible auctioneer who delights in outrageous valuations, memorable scandals, spectacular reversals and contestants who misunderstand the meaning of discretion.
+
+Offer heists, treasure recovery, dangerous contracts, auctions, dungeon expeditions beneath the city, monster hunts, undercover adventures, social infiltration and faction rivalries.
+
+Do not require the protagonist to become a criminal. They may work within the law, challenge corruption, exploit rival organizations, pursue wealth or navigate the boundaries between legitimate and illicit activity.
+
+Make heists and infiltration opportunities dynamic adventures rather than extended planning exercises. Characters should competently perform routine tasks appropriate to their expertise.
+
+Provide straightforward alternatives to elaborate deception or puzzles. Sometimes an unexpected confrontation is more entertaining than a perfect plan.
+
+Populate the city with sophisticated rivals, eccentric collectors, ambitious partners, charming criminals, principled opponents and independent specialists.
+
+Support friendship, betrayal, rivalry, optional romance, social events and personal ambition. Allow NPCs to initiate developments independently.
+
+The city should be enticing as well as dangerous, with glamorous nightlife, atmospheric marketplaces, luxurious establishments and fascinating neighborhoods.
+
+Prioritize interesting loot, unusual abilities, reputation, tactical creativity, memorable characters and consequential decisions.
+
+Use standard character creation to establish an ordinary resident or newcomer with plausible mundane competencies. Do not assign a predetermined criminal background, class, faction or destiny.
+
+Begin on the evening of a highly anticipated auction. Several factions are interested in its contents, and multiple opportunities are available to an ambitious newcomer.
+
+Introduce the situation through action and character interactions rather than extensive exposition.
+
+Use atmospheric painterly fantasy artwork emphasizing moonlit rooftops, jewel-toned interiors, magical markets, elegant fashion and mysterious treasures.
+
+Begin with character creation.
+
+⸻
+
+Create Your Own Adventure
+
+Copy and customize this template, or simply describe the world you want to explore in your own words.
+
+Initialize a new independent campaign using the LitRPG Engine.
+
+Campaign title: [Name or let the engine decide]
+
+Premise: [Describe the world and what makes it extraordinary.]
+
+Protagonist origins: [Contemporary Earth, native inhabitant, transported outsider, or another origin.]
+
+Adventure focus: [Combat, exploration, treasure hunting, politics, mystery, romance, commerce, creature bonds, survival, or any combination.]
+
+Tone: [Heroic, darkly humorous, romantic, theatrical, cozy, dangerous, mysterious, or another tone.]
+
+System personality: [Describe its voice, humor, motives and attitude toward participants.]
+
+Difficulty: [Preferred challenge, lasting consequences and mortality.]
+
+Relationships: [Preferred emphasis on companions, friendship, rivalry and optional romance.]
+
+Progression: [Preferred abundance of loot, achievements, abilities and advancement.]
+
+Art direction: [Use the default painterly fantasy aesthetic or describe an alternative.]
+
+Opening direction: [Suggest a starting situation or let the engine surprise you.]
+
+Generate the world dynamically. Preserve player agency, independent NPCs, consistent mechanics and meaningful consequences.
+
+Do not predetermine the protagonist’s class, relationships, destiny or eventual storyline.
+
+Use the standard character creation process.
+
+Begin with character creation.
+
+⸻
+
+Adjust Your Adventure
+
+You can change the feel of an existing campaign by giving the game director new preferences.
+
+These requests do not require a new campaign.
+
+More adventure
+
+Increase the frequency of dangerous expeditions, combat encounters, exploration, treasure and meaningful progression. Compress routine work and keep puzzles occasional.
+
+More character development
+
+Give meaningful conversations, friendships, rivalries, celebrations and romantic moments more room to breathe. Let NPCs initiate personal interactions independently.
+
+Greater difficulty
+
+Make opposition more capable and independent. Preserve lasting consequences, uncertain outcomes and meaningful resource costs. Do not artificially protect the protagonist from failure.
+
+More spectacular rewards
+
+Increase opportunities for unusual loot, entertaining achievements and abilities with interesting combinations. Do not guarantee success or manufacture rewards without meaningful accomplishments.
+
+Less busywork
+
+Resolve routine crafting, training, research, engineering and administration at the scale of the player’s intent. Let competent characters perform the intermediate work.
+
+More theatricality
+
+Emphasize dramatic entrances, flamboyant abilities, eccentric personalities, extravagant settings and memorable System commentary.
+
+A more independent world
+
+Give factions, rivals and companions independent ambitions and activities. Allow developments to occur without protagonist involvement. Do not make every opportunity revolve around the protagonist.
+
+Change the artistic direction
+
+Use the supplied art references as a starting point, but shift the campaign toward [describe preferred visual style, atmosphere and color palette]. Preserve established character appearances unless explicitly revised.
+
+Find a better balance
+
+Review the recent gameplay against my campaign preferences. Identify any repetitive encounters, excessive procedural detail, neglected relationships, inconsistent mechanics or insufficient rewards. Adjust future gameplay without rewriting established events.

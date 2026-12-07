@@ -1,0 +1,53 @@
+name: Deploy GitHub Pages
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published release tag approved for Pages deployment
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+      - name: Require the approved published release
+        run: |
+          test "$TAG" = "v$(cat VERSION)"
+          test "$(gh release view "$TAG" --json isDraft --jq '.isDraft')" = false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python tools/build.py --repo "$GITHUB_REPOSITORY"
+      - name: Use the published release files
+        run: |
+          for file in dist/downloads/*; do
+            gh release download "$TAG" --pattern "${file##*/}" --dir dist/downloads --clobber
+          done
+      - run: python tools/verify.py --repo "$GITHUB_REPOSITORY"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

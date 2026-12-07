@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17231e">
+<title>Playtest Feedback | LitRPG Engine</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="feedback.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="index.html"><img src="assets/mark.svg" width="34" height="34" alt="">LitRPG Engine</a>
+<nav aria-label="Feedback navigation"><a href="index.html#resources">Back to playtest resources</a></nav>
+</div></header>
+<main class="section parchment">
+<div class="wrap">
+<div class="section-heading"><p class="eyebrow">Community Playtest v{{version}}</p><h1>Playtest feedback</h1>
+<p>Every question is optional. Answers stay in this page until you download them. Send the downloaded file privately to your playtest contact.</p></div>
+<form id="player-feedback" class="feedback-form" data-version="v{{version}}" autocomplete="off">
+<label for="campaign">Campaign or premise</label><input id="campaign" name="campaign" type="text" maxlength="200">
+<label for="turns">Approximate turns played</label><input id="turns" name="turns" type="number" min="0" max="100000">
+<label for="enjoyment">Overall enjoyment</label><select id="enjoyment" name="enjoyment"><option value="">Choose a rating</option><option>1 / 5</option><option>2 / 5</option><option>3 / 5</option><option>4 / 5</option><option>5 / 5</option></select>
+<label for="highlight">Favorite moment</label><textarea id="highlight" name="highlight" rows="3" maxlength="3000"></textarea>
+<label for="friction">What got in the way?</label><textarea id="friction" name="friction" rows="3" maxlength="3000"></textarea>
+<label for="improvement">What would you change?</label><textarea id="improvement" name="improvement" rows="3" maxlength="3000"></textarea>
+<label for="continue">Would you continue this campaign?</label><select id="continue" name="continue"><option value="">Choose an answer</option><option>Yes</option><option>Maybe</option><option>No</option></select>
+<div class="actions"><button type="submit" class="button dark" disabled>Download my feedback</button><a href="{{feedback}}" download>Blank template ↓</a></div>
+<p id="feedback-status" role="status"></p>
+<noscript><p>Download the blank template to provide feedback with JavaScript disabled.</p></noscript>
+</form>
+{{issues_link}}
+</div>
+</main>
+</body></html>
