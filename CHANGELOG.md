@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.1 · Community Playtest
+
+- Show a portrait option for each identifiable character when introduced. Approved portraits supply the likeness for later illustrations and carry across checkpoints.
+- Reuse available chat attachments and Project images before requesting another upload. Recognize PNG and WebP reference files by filename stem and attempt generation in the same reply when the tool can use them.
+
 ## v0.2.0 · Community Playtest
 
 - The first Detailed Creator portrait, later previews, and scene art use the actual style master, with the closest portrait or scene reference when supported.

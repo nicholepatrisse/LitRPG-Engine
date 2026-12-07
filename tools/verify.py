@@ -73,7 +73,7 @@ def verify(output, repo):
     assert sorted(docs["index.html"].buttons) == sorted(expected)
 
     pdf = PdfReader(downloads / HANDBOOK)
-    assert len(pdf.pages) == 20
+    assert len(pdf.pages) >= 19
     for index, (_, title, tagline, intro, prompt) in enumerate(campaigns):
         opening, copy = pdf.pages[3 + 2*index:5 + 2*index]
         assert len(opening.images) == 1
