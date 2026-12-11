@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.3.0
+
+- Download any of eight standalone campaigns, including The Wonderwood Expedition. Every ZIP contains the engine, campaign guide, art direction, and visual references.
+- Installation uses a dedicated local campaign folder and ChatGPT Project. Send **Start this campaign** to use the installed campaign’s opening.
+- The Player Handbook and portal use new studio illustrations and feature the approved Wonderwood master painting.
+- Custom campaign instructions cover quick setup and include prompts for a campaign guide, art direction, master painting, and reference sheets.
+
+
 ## v0.2.2 · Community Playtest
 
 - The portal and Player Handbook put the art-reference setup before the first game. Project instructions mention the master during setup if it is missing and allow text play to continue.

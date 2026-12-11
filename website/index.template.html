@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="An illustrated sandbox RPG for ChatGPT Projects. Install the LitRPG Engine and start your own campaign.">
-<meta name="theme-color" content="#17231e">
+<meta name="theme-color" content="#1b182a">
 <title>LitRPG Engine | Community Playtest</title>
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -33,16 +33,15 @@
 <div class="wrap">
 <div class="section-heading"><p class="eyebrow">Installation</p><h2 id="install-title">Set up your Project</h2><p>You’ll need a ChatGPT account with Projects and file uploads. Setup takes about five minutes before character creation.</p></div>
 <div class="setup-grid"><ol class="steps">
-<li><div><h3>Download the engine files</h3><p>Save both runtime files and keep their filenames. The ZIP includes the entire kit if you prefer a single download. Unzip it before setup.</p>
-<div class="download-list"><a href="{{rules}}" download>02_PLAY_RULES.md <span aria-hidden="true">↓</span></a><a href="{{state}}" download>03_CAMPAIGN_STATE.md <span aria-hidden="true">↓</span></a></div></div></li>
-<li><div><h3>Create a ChatGPT Project</h3><p>From ChatGPT, create a Project. Open its settings or instructions menu, paste the text below into <strong>Project instructions</strong>, and save.</p>
+<li><div><h3>Extract a campaign to its own folder</h3><p>Choose a <a href="#campaigns">campaign ZIP</a>. Extract it to a new local folder and keep its files together. For an original world, follow the <a href="#custom-campaign-setup">custom campaign setup</a>.</p></div></li>
+<li><div><h3>Create a ChatGPT Project for that campaign</h3><p>Use the campaign name for the Project. Paste the contents of <strong>Project-Instructions.txt</strong> into <strong>Project instructions</strong> and save.</p>
 <div class="actions"><button type="button" class="button dark" data-copy="project-instructions">Copy Project Instructions</button><a class="text-link" href="{{instructions}}" download>Download TXT ↓</a></div>
 <details class="copy-panel"><summary>Read or select the instructions</summary><pre id="project-instructions" tabindex="0">{{project_text}}</pre></details></div></li>
-<li><div><h3>Add the two runtime sources</h3><p>Upload <strong>02_PLAY_RULES.md</strong> and <strong>03_CAMPAIGN_STATE.md</strong> individually to the Project’s Sources.</p></div></li>
-<li><div><h3>Install the art references</h3><p>Before the first portrait, extract the <a href="{{style}}" download>Art References ZIP</a>. Add <strong>STYLE_MASTER.png</strong> and the relevant portrait or scene PNGs to Project Sources. If the image tool cannot use a Project copy, attach the needed image in the play chat. You can start in text while art is deferred.</p></div></li>
-<li><div><h3>Open a new chat inside the Project</h3><p>Send <strong>New game</strong> for original pitches, or paste a <a href="#campaigns">starter prompt</a>. Detailed Creator is the default. Say <strong>Quick Start</strong> to play right away.</p></div></li>
+<li><div><h3>Upload the campaign and engine documents</h3><p>In Project Sources, add <strong>02_PLAY_RULES.md</strong>, <strong>03_CAMPAIGN_STATE.md</strong>, <strong>04_CAMPAIGN_GUIDE.md</strong>, and <strong>00_ART_DIRECTION.md</strong> individually. </p></div></li>
+<li><div><h3>Add the campaign’s art references</h3><p>Add <strong>01_MASTER_STYLE.png</strong> and the sheets listed in the art direction that match the scene. Start with <strong>02_CHARACTER_STUDIES.png</strong> for portraits. If the image tool needs a chat attachment, attach the same PNGs there. You can begin in text.</p></div></li>
+<li><div><h3>Start in a new Project chat</h3><p>Send <strong>Start this campaign</strong>, or add <strong>Quick Start</strong> to get into play faster. For an original world, send <strong>New game</strong>. Keep checkpoints in your campaign folder.</p></div></li>
 </ol>
-<aside class="kit-card"><img src="assets/install.webp" width="900" height="506" alt="A cartographer at a lantern-lit workbench" loading="lazy"><div><h3>The complete kit</h3><p>Engine files, guides, the illustrated handbook, and the approved art reference in one archive.</p><div class="actions"><a class="button gold" href="{{kit}}" download>Download ZIP ↓</a><a class="text-link" href="https://chatgpt.com/">Open ChatGPT ↗</a></div></div></aside></div>
+<aside class="kit-card"><img src="assets/install.webp" width="960" height="720" alt="" loading="lazy"><div><h3>Build an original campaign</h3><p>The shared engine, Player Handbook, and general art references in one kit.</p><div class="actions"><a class="button gold" href="{{kit}}" download>Download ZIP ↓</a><a class="text-link" href="#custom-campaign-setup">Custom campaign setup ↗</a></div></div></aside></div>
 </div>
 </section>
 
@@ -50,17 +49,21 @@
 {{starters}}
 </div></section>
 
+<section class="section parchment" id="custom-campaign-setup" aria-labelledby="custom-campaign-title"><div class="wrap">
+{{custom_campaign}}
+</div></section>
+
 <section class="section parchment" id="guide" aria-labelledby="guide-title"><div class="wrap">
 <div class="section-heading"><p class="eyebrow">Player guide</p><h2 id="guide-title">Play the scene</h2><p>The numbered choices are suggestions. Type any action or dialogue in your own words.</p></div>
 <div class="guide-grid">
-<div><img class="plate" src="assets/player.webp" width="900" height="506" alt="One adventurer braces a shield against a closing stone gate while a companion slips through" loading="lazy">
+<div><img class="plate" src="assets/player.webp" width="900" height="506" alt="An adventurer braces a shield against a closing gate as a companion points toward a side passage" loading="lazy">
 <blockquote>“I wedge the gate open with my shield and ask the crew to take the side passage.”<cite>Example player action</cite></blockquote></div>
 <div class="entries">
 <article><h3>Create a hero</h3><p>Choose Detailed Creator for the full wizard, Quick Start to get into play, or Custom Concept to adapt your description. Approve a specific portrait to make it your visual reference.</p></article>
 <article><h3>Fight, explore, and grow</h3><p>Read positions, enemy intent, and resources. Try the environment, retreat, or negotiate. Discover powers and class opportunities through play. Equip useful gear, open earned loot boxes, and look for surprising uses for their contents.</p></article>
 <article><h3>Let the world move</h3><p>Follow quests, delegate work to capable allies, and issue compatible orders together. Rivals act on their own clocks. Stay for a conversation or leave when the next opportunity calls.</p></article>
 <article><h3>Inspect and illustrate</h3><p>Type <strong>Character</strong>, <strong>Inventory</strong>, <strong>Abilities</strong>, <strong>Map</strong>, <strong>Journal</strong>, or <strong>Party</strong>. Type <strong>Illustrate this scene</strong> for art when image generation is available.</p></article>
-<article><h3>Save and restore</h3><p>Type <strong>Save campaign</strong> and keep the full checkpoint. In a fresh Project chat, attach it and type <strong>Load campaign [name], branch [branch], revision [revision]</strong>. Verify the pending choice, clock, and resources before acting. Give unrelated campaigns their own chats or Projects.</p></article>
+<article><h3>Save and restore</h3><p>Type <strong>Save campaign</strong> and keep the full checkpoint. In a fresh Project chat, attach it and type <strong>Load campaign [name], branch [branch], revision [revision]</strong>. Verify the pending choice, clock, and resources before acting. Keep each campaign in its own Project and local folder.</p></article>
 </div></div></div></section>
 
 <section class="section forest" id="customize" aria-labelledby="customize-title"><div class="wrap">
@@ -68,9 +71,10 @@
 </div></section>
 
 <section class="section parchment" id="art" aria-labelledby="art-title"><div class="wrap">
-<div class="section-heading"><p class="eyebrow">Art references</p><h2 id="art-title">Paint the world</h2><p>Use the approved painterly master for opaque strokes, expressive faces, and atmospheric light. The campaign covers show how the technique translates to different worlds.</p></div>
-<figure class="art-card"><img src="assets/master.webp" width="1100" height="619" alt="Approved style reference showing a ferry crossing a flooded civic concourse" loading="lazy"><figcaption><div><h3>Style master</h3><p>Extract the ZIP and add the style master and matching reference PNGs to your Project. If the image tool cannot access them for the first portrait, attach them directly in chat or continue in text.</p></div><a class="button dark" href="{{style}}" download>Download all 9 references (ZIP) ↓</a></figcaption></figure>
-<p><a class="text-link" href="{{art_guide}}" download>Download the art reference guide ↓</a></p>
+<div class="section-heading"><p class="eyebrow">Art references</p><h2 id="art-title">Paint the world</h2><p>Each campaign has its own master painting, style directions, and reference sheets. For an original world, use the shared reference library below.</p></div>
+<figure class="art-card"><img src="assets/featured-style.webp" width="1100" height="619" alt="A young explorer and their grown-up look toward a lantern-lit village in the forest canopy" loading="lazy"><figcaption><div><h3>The Wonderwood Expedition</h3><p>The campaign’s master painting guides its woodland palette and storybook atmosphere. The campaign ZIP includes the master, the matching reference sheets, and instructions for adding them to your Project.</p></div><a class="button dark" href="{{featured_campaign}}" download>Download Wonderwood (ZIP) ↓</a></figcaption></figure>
+<p>For an original world, <a class="text-link" href="{{style}}" download>download the shared reference library (ZIP) ↓</a> or <a class="text-link" href="#custom-campaign-setup">create your own artwork</a>.</p>
+<p><a class="text-link" href="{{art_guide}}" download>Download the shared art reference guide ↓</a></p>
 </div></section>
 
 <section class="section night" id="resources" aria-labelledby="resources-title"><div class="wrap">
@@ -82,7 +86,7 @@
 </div><aside class="feedback-card"><h3>Tell us how it played</h3><p>Tell us what worked and what got in the way. The short form asks for no name or email address.</p>
 <a class="button gold" href="{{feedback_form}}">Open feedback form ↗</a>
 {{issues_link}}</aside></div>
-<div class="release-info"><h3>Community Playtest v{{version}}</h3><p>This snapshot includes the current ChatGPT engine, five authored starter adventures, and the approved style anchor.</p><a class="text-link" href="{{changelog}}" download>Release notes ↓</a>
+<div class="release-info"><h3>Community Playtest v{{version}}</h3><p>This snapshot includes the current ChatGPT engine, {{campaign_count}} standalone campaign packs, and the illustrated Player Handbook.</p><a class="text-link" href="{{changelog}}" download>Release notes ↓</a>
 <p><a class="text-link" href="{{handbook}}" download>Download the Player Handbook PDF ↓</a></p></div>
 </div></section>
 </main>

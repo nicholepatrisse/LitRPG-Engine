@@ -1,10 +1,10 @@
 # LitRPG Engine
 
-An illustrated sandbox RPG that runs inside ChatGPT Projects. Create a character, explore an original world, and choose any plausible action. The game engine, handbook, and web portal are packaged here for the **v0.2.2 Community Playtest**.
+An illustrated sandbox RPG that runs inside ChatGPT Projects. Create a character, explore an original world, and choose any plausible action. The game engine, handbook, and web portal are packaged here for the **v0.3.0 Community Playtest**.
 
 ## Install and play
 
-Open the published GitHub Pages portal from the repository's deployment link. It walks you through the three required files, provides the complete kit, and lets you copy the Project Instructions and starter prompts. In this review copy, open the built portal locally as shown below. Players use ChatGPT Projects and can play with text even when illustration tools are unavailable.
+Choose a campaign ZIP in the portal. Extract it into its own folder and follow its `INSTALL.md`. Each archive includes the engine, campaign guide, art direction, and matching visual references. Create a separate ChatGPT Project for each campaign, add its files to Project Sources, and send **Start this campaign** in a new chat. For your own setting, paste the Project instructions, upload the two base files, and send **New game**. The custom campaign setup includes prompts to write your own campaign guide and art direction and create matching reference art. [Custom campaign setup](campaigns/custom-campaign.md)
 
 ## Build a local review copy
 
@@ -14,18 +14,20 @@ Run these commands from this repository's root with Python 3.11 or newer.
 python3 -m venv .venv
 . .venv/bin/activate
 pip install -r requirements.txt
-python tools/build.py
-python tools/verify.py
-python -m http.server 8765 --bind 127.0.0.1 --directory dist
+python tools/build.py --output dist/v0.3.0
+python tools/verify.py --output dist/v0.3.0 --campaign-source ../campaigns
+python -m http.server 8765 --bind 127.0.0.1 --directory dist/v0.3.0
 ```
 
-Open http://127.0.0.1:8765. The generated portal and player downloads are in `dist/`. The local PDF's relative resource links address files alongside it. The GitHub build renders absolute links to that version's release assets for readers who download the PDF independently.
+The optional `--campaign-source` check compares the release copies byte for byte with the authoring folders. Use it when the sibling `campaigns/` directory is available.
+
+Open http://127.0.0.1:8765. The generated portal and player downloads are in `dist/v0.3.0/`. The local PDF's relative resource links address files alongside it. The GitHub build renders absolute links to that version's release assets for readers who download the PDF independently.
 
 ## Source layout
 
 - `engine/` contains the three required installation texts.
-- `campaigns/` contains the authored campaign collection, custom template, and adjustments in one canonical source.
-- `art/` contains the approved style master and selected release illustrations.
+- `campaigns/` contains the standalone campaign sources and the shared custom campaign template and adjustments.
+- `art/` contains shared art references for original worlds and the studio illustrations used across the release.
 - `handbook/` contains the PDF source. It reads the canonical campaign collection, instructions, and artwork.
 - `website/` contains the static portal and feedback link.
 - `tools/` builds and verifies both outputs. Only the build uses Python.

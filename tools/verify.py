@@ -9,6 +9,10 @@ from pypdf import PdfReader
 
 from build import ART_PACK, ART_REFERENCES, FEEDBACK_FORM, HANDBOOK, ITEMS, KIT, ROOT, VERSION
 from starter_content import read_starters
+from custom_campaign import read_custom_campaign
+from campaign_packs import DIRECTION, ENGINE, GUIDE, MASTER, archive_name, install_readme, read_campaigns, source_files
+import re
+from filecmp import cmp
 
 class Document(HTMLParser):
     def __init__(self, path):
@@ -45,9 +49,36 @@ class Document(HTMLParser):
 def folded(text):
     return " ".join(text.split())
 
-def verify(output, repo):
+def verify_campaign_sources(campaigns, source_root):
+    if not source_root.is_dir():
+        raise ValueError(f"Campaign source directory missing: {source_root}")
+    complete_folders = {
+        guide.parent.name for guide in source_root.glob(f"*/{GUIDE}")
+        if (guide.parent / DIRECTION).is_file()
+    }
+    packaged_folders = {campaign.title for campaign in campaigns}
+    assert complete_folders == packaged_folders, (
+        f"Campaigns missing from the release: {sorted(complete_folders - packaged_folders)}. "
+        f"Campaigns missing from the source: {sorted(packaged_folders - complete_folders)}."
+    )
+    for campaign in campaigns:
+        source_folder = source_root / campaign.title
+        packaged = {path.name: path for path in source_files(campaign.folder)}
+        authored = {path.name: path for path in source_files(source_folder)}
+        assert packaged.keys() == authored.keys(), f"Campaign files differ: {campaign.title}"
+        for name, source in authored.items():
+            assert cmp(source, packaged[name], shallow=False), f"Release copy differs from {source}"
+
+def verify(output, repo, campaign_source=None):
     downloads = output / "downloads"
-    local_assets = {KIT, HANDBOOK, ART_PACK, *(name for name, _ in ITEMS.values())}
+    campaigns = list(read_campaigns())
+    assert campaigns, "No release campaigns"
+    assert len({campaign.key for campaign in campaigns}) == len(campaigns)
+    if campaign_source is not None:
+        verify_campaign_sources(campaigns, campaign_source)
+        print("Verified release campaign sources against the authoring folders.")
+    campaign_downloads = {archive_name(campaign) for campaign in campaigns}
+    local_assets = {KIT, HANDBOOK, ART_PACK, *campaign_downloads, *(name for name, _ in ITEMS.values())}
     base = f"https://github.com/{repo}/releases/download/v{VERSION}/" if repo else ""
     docs = {name: Document(output / name) for name in ("index.html",)}
     assert FEEDBACK_FORM in docs["index.html"].links
@@ -64,25 +95,39 @@ def verify(output, repo):
             if ref.fragment:
                 assert ref.fragment in docs[target].ids, url
 
-    _, campaigns, _, template, _, adjust = read_starters()
+    _, _, _, _, _, adjust = read_starters()
+    setup, prompts = read_custom_campaign()
     instructions = (ROOT / "engine/Project-Instructions.txt").read_text().strip()
-    expected = {f"prompt-{key}": prompt for key, _, _, _, prompt in campaigns}
-    expected.update({f"example-{i}": prompt for i, (_, prompt) in enumerate(adjust)})
-    expected.update({"custom-campaign": template, "project-instructions": instructions})
+    expected = {f"example-{i}": prompt for i, (_, prompt) in enumerate(adjust)}
+    expected.update({f"custom-prompt-{i}": prompt for i, (_, prompt) in enumerate(prompts)})
+    expected["project-instructions"] = instructions
     assert docs["index.html"].blocks == expected
     assert sorted(docs["index.html"].buttons) == sorted(expected)
 
     pdf = PdfReader(downloads / HANDBOOK)
-    assert len(pdf.pages) >= 19
-    for index, (_, title, tagline, intro, prompt) in enumerate(campaigns):
-        opening, copy = pdf.pages[3 + 2*index:5 + 2*index]
-        assert len(opening.images) == 1
-        assert all(folded(s) in folded(opening.extract_text()) for s in (title, tagline, *intro))
-        assert folded(prompt) in folded(copy.extract_text()), title
-    assert folded(template) in folded(pdf.pages[13].extract_text())
+    assert len(pdf.pages) >= 3 + len(campaigns) + 6
+    install_text = folded(pdf.pages[2].extract_text())
+    for phrase in ("04_CAMPAIGN_GUIDE.md", "00_ART_DIRECTION.md", MASTER, "Start this campaign"):
+        assert phrase in install_text, phrase
+    for index, campaign in enumerate(campaigns, 3):
+        page = pdf.pages[index]
+        opening = folded(page.extract_text())
+        assert len(page.images) == 1
+        assert all(folded(s) in opening for s in (campaign.title, campaign.tagline, campaign.genre, campaign.setting))
+        url = (base or "downloads/") + archive_name(campaign)
+        assert url in docs["index.html"].links
+        assert any(str(ref.get_object().get("/A", {}).get("/URI")) == base + archive_name(campaign)
+                   for ref in page["/Annots"]), campaign.title
+    after_campaigns = 3 + len(campaigns)
+    custom_pages = folded(" ".join(page.extract_text() for page in pdf.pages[after_campaigns:after_campaigns + 4]))
+    for title, _ in setup:
+        assert folded(title) in custom_pages, title
+    for title, prompt in prompts:
+        assert folded(title) in custom_pages, title
+        assert folded(prompt) in custom_pages, title
     for title, prompt in adjust:
-        assert folded(prompt) in folded(pdf.pages[15].extract_text()), title
-    appendix = folded(" ".join(page.extract_text() for page in pdf.pages[18:]))
+        assert folded(prompt) in folded(pdf.pages[after_campaigns + 5].extract_text()), title
+    appendix = folded(" ".join(page.extract_text() for page in pdf.pages[after_campaigns + 8:]))
     for paragraph in instructions.splitlines():
         if paragraph:
             assert folded(paragraph) in appendix
@@ -106,9 +151,23 @@ def verify(output, repo):
         assert art.read("Art-Reference-Guide.md") == (ROOT / "art/README.md").read_bytes()
         assert art.read("LICENSE") == (ROOT / "LICENSE").read_bytes()
 
+    for campaign in campaigns:
+        files = source_files(campaign.folder)
+        names = {path.name for path in files}
+        refs = set(re.findall(r"\]\(([^/)]+\.png)\)", (campaign.folder / DIRECTION).read_text()))
+        assert len(refs) >= 6 and MASTER in refs and refs <= names
+        with ZipFile(downloads / archive_name(campaign)) as archive:
+            assert archive.testzip() is None
+            files += [*(ROOT / "engine" / name for name in ENGINE), ROOT / "LICENSE"]
+            prefix = f"{campaign.title}/"
+            assert set(archive.namelist()) == {prefix + path.name for path in files} | {prefix + "INSTALL.md"}
+            assert archive.read(prefix + "INSTALL.md").decode() == install_readme(campaign)
+            for path in files:
+                assert archive.read(prefix + path.name) == path.read_bytes(), path
+
     with ZipFile(downloads / KIT) as archive:
         assert archive.testzip() is None
-        assert set(archive.namelist()) == (local_assets - {KIT}) | {"LICENSE"}
+        assert set(archive.namelist()) == (local_assets - campaign_downloads - {KIT}) | {"LICENSE"}
         for name in archive.namelist():
             source = ROOT / name if name == "LICENSE" else downloads / name
             assert archive.read(name) == source.read_bytes(), name
@@ -121,5 +180,6 @@ if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "dist")
     parser.add_argument("--repo")
+    parser.add_argument("--campaign-source", type=Path, help="Compare release copies to the campaign authoring directory.")
     args = parser.parse_args()
-    verify(args.output, args.repo)
+    verify(args.output, args.repo, args.campaign_source)

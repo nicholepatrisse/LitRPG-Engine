@@ -6,7 +6,8 @@ The original LitRPG Engine release material is licensed under [Creative Commons 
 | --- | --- |
 | Engine, authored adventures, handbook, website, and build source | Original LitRPG Engine project material |
 | Art reference ZIP | Nine original style images from the supplied project-upload set, including the approved style master |
-| Website and handbook illustrations | Original generated artwork created for the LitRPG Engine release |
+| Campaign packs | Original LitRPG Engine campaign guides, art direction, and reference paintings |
+| Website and handbook illustrations | Campaign master paintings and original generated artwork created for the LitRPG Engine release |
 | Pillow, ReportLab, and pypdf | External build dependencies under their own licenses |
 
 The technical issue form uses GitHub Issues, which can be public. The Google Form accepts playtest feedback without collecting email addresses.
